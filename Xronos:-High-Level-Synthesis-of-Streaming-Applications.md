@@ -1,3 +1,3 @@
-Welcome to Xronos !
+Welcome to Xronos HLS !
 
-Xronos is a hardware generator from CAL dataflow programming language.
+Xronos is a hardware synthesizer for CAL dataflow programming language.
